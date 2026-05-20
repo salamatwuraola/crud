@@ -1,0 +1,137 @@
+body {
+    font-family: Verdana, sans-serif;
+    background: #99ccff;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    width: 400px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Student Info Styling - Simple */
+.student-info {
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.student-info p {
+    margin: 5px 0;
+}
+
+.student-info strong {
+    color: #004d99;
+}
+
+.input-box {
+    display: flex;
+}
+
+.input-box input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.input-box button {
+    padding: 8px 12px;
+    border: none;
+    background: #004d99;
+    color: white;
+    cursor: pointer;
+    border-radius: 0px 10px 10px 0px;
+}
+
+.input-box button:hover {
+    background: #003366;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.task-text {
+    cursor: pointer;
+}
+
+.task-text:hover {
+    background-color: #f0f0f0;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+}
+
+button.edit {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0 4px;
+}
+
+button.edit:hover {
+    transform: scale(1.1);
+}
+
+button.delete {
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0 4px;
+}
+
+button.delete:hover {
+    transform: scale(1.1);
+}
+
+.edit-input {
+    flex: 1;
+    padding: 4px;
+    border: 1px solid #004d99;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: inherit;
+}
